@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tran Dinh Hoang – Network &amp; Infrastructure Engineer</title>
+<meta name="description" content="CV of Tran Dinh Hoang, network, infrastructure and security engineer based in Japan. Team lead, trilingual (Japanese, English, Vietnamese).">
+<style>
+  :root { --fg:#1d2433; --muted:#5b6475; --accent:#0b6bcb; --bg:#ffffff; --card:#eef2f7; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6e9ef; --muted:#9aa3b2; --accent:#5aa9ff; --bg:#11151c; --card:#1d2430; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Hiragino Sans",sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width:860px; margin:0 auto; padding:48px 24px; }
+  h1 { margin:0; font-size:2rem; }
+  h2 { font-size:1.05rem; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); border-bottom:2px solid var(--card); padding-bottom:6px; margin-top:40px; }
+  .role { color:var(--muted); margin:4px 0 12px; font-size:1.1rem; }
+  .links a { color:var(--accent); margin-right:16px; text-decoration:none; }
+  .item { margin-bottom:28px; }
+  .item h3 { margin:0; font-size:1.05rem; }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .stack { font-size:.88rem; color:var(--muted); margin-top:4px; }
+  ul { padding-left:20px; margin:6px 0; }
+  li { margin:2px 0; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; padding:0; list-style:none; }
+  .tags li { background:var(--card); padding:3px 10px; border-radius:999px; font-size:.88rem; }
+  .highlights { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-top:16px; }
+  .highlights div { background:var(--card); border-radius:10px; padding:12px 14px; }
+  .highlights b { display:block; font-size:1.35rem; color:var(--accent); }
+  .highlights span { font-size:.85rem; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:.93rem; }
+  td { padding:5px 8px 5px 0; vertical-align:top; border-bottom:1px solid var(--card); }
+  td:last-child { white-space:nowrap; color:var(--muted); text-align:right; }
+  footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
+  @media print { body { font-size:11.5px; } main { padding:0; } .links a { color:inherit; } h2 { margin-top:22px; } .item { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Tran Dinh Hoang</h1>
+    <p class="role">Network &amp; Infrastructure Engineer · Team Lead · Security · Japan</p>
+    <p class="links">
+      <a href="https://github.com/dinhhoangtran">GitHub</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Network and infrastructure engineer with about 3.5 years in Open RAN mobile networks in Japan, leading teams of 8–11 engineers. Operated around 20,000 network devices under strict SLAs, and designed, built and ran a verification lab that diagnosed and upgraded more than 25,000 devices. Hands-on with L2/L3 design, IPsec VPN, firewalls, SIEM, Linux servers and Python automation, and proactive in raising security beyond the requested scope. Works daily in Japanese, English and Vietnamese with engineers and vendors in Japan, India, Taiwan and China. Now focusing on IT security operations.</p>
+    <div class="highlights">
+      <div><b>25,000+</b><span>devices diagnosed &amp; upgraded in the lab</span></div>
+      <div><b>~20,000</b><span>production devices operated under SLA</span></div>
+      <div><b>6h → 2h</b><span>per-device upgrade time via Python automation</span></div>
+      <div><b>11</b><span>engineers led as team lead</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="item">
+      <h3>IT Infrastructure Engineer · Team Lead</h3>
+      <div class="meta">HJC Co., Ltd. (on-site at a network equipment vendor) · Jan 2025 – present</div>
+      <p>Design, build and operation of a verification lab for Open RAN equipment of a major Japanese mobile carrier: firmware upgrades, hardware diagnostics and RMA.</p>
+      <ul>
+        <li>Designed the lab network on 3 Cisco NCS 540 (IOS XR) routers: 3 VLANs separating host and BMC segments, static routing, rack and cabling layout for up to 70 devices tested in parallel.</li>
+        <li>Built 3 Rocky Linux servers (DHCP, TFTP, HTTPS, PXE, automation web app) in a 2-node load-balanced plus 1 standby setup.</li>
+        <li>Configured the edge firewall and a certificate-based IPsec VPN to the customer lab with the customer's engineers; added ZeroTier VPN for remote access.</li>
+        <li>Completed diagnostics and firmware upgrades for 25,000+ devices in about 2 years; led Python automation that cut upgrade time from 6h to 2h per device and reduced human error.</li>
+        <li>Proposed and rolled out security hardening beyond the requested scope: HTTPS, firewalld, Wazuh SIEM, VPN, account privilege separation, and IC-card physical access. Agreed priorities with the customer using a risk matrix.</li>
+        <li>Root-caused a DHCP outage the team could not solve by enforcing "check from Layer 1 first" (dirty / half-inserted SFPs), then made SFP cleaning and a layered troubleshooting procedure team standard.</li>
+        <li>Moved upgrade scripts from engineers' PCs to lab servers so laptop or Wi-Fi failures no longer interrupt jobs; automated log upload to SharePoint to prevent SSD exhaustion.</li>
+        <li>Daily coordination in English with the carrier's engineers in India and ODM vendors in Taiwan and China, and in Japanese / Vietnamese with logistics and forwarders. Wrote build and troubleshooting runbooks and reported progress with Gantt charts.</li>
+      </ul>
+      <div class="stack">Cisco NCS 540 (IOS XR) · Rocky Linux · IPsec VPN · ZeroTier · firewalld · Wazuh · Python · SharePoint · Team of 11</div>
+    </div>
+
+    <div class="item">
+      <h3>Automation Team Lead (RPA / Python)</h3>
+      <div class="meta">GRCS Inc. (project for a securities firm) · Feb 2024 – Dec 2024</div>
+      <ul>
+        <li>Led a team of 8 from requirements to operation for RPA and Python apps that streamline back-office work; 4 apps cut workload by 60% on average.</li>
+        <li>Found hidden Excel macros that the users themselves did not know about through interviews and sample analysis, and built them into the requirements.</li>
+        <li>Kept the deadline under schedule risk by shipping an interim release first.</li>
+      </ul>
+      <div class="stack">Windows · Python · UiPath · Power Automate · Excel · Team of 8</div>
+    </div>
+
+    <div class="item">
+      <h3>Network Operations Engineer → OJT Trainer → Team Lead</h3>
+      <div class="meta">IT Camper Co., Ltd. (dispatched to a network equipment vendor) · Jul 2022 – Jan 2024</div>
+      <p>Vendor-side operations and maintenance of around 20,000 floor switches and baseband units in a major Japanese carrier's Open RAN network.</p>
+      <ul>
+        <li>Handled 30–50 incident tickets a day under SLA (first response 15 min, root cause and plan within 1 h): link down / flaps, PTP sync loss, hardware alarms, inventory vs. OSS data mismatches.</li>
+        <li>Fixed VLAN, PTP, SNMP, Syslog and TWAMP misconfigurations, and gave findings on neighbouring third-party devices to support multi-vendor troubleshooting.</li>
+        <li>Applied OS and security patches to ~2,000 devices in night maintenance windows under change approval; TeraTerm macros cut time from 90 to 20 min per device.</li>
+        <li>Found that simultaneous switch reboots were caused by an unannounced security scan from another department, and set up information sharing between teams.</li>
+        <li>Traced a failed rollout to a trailing space in hostnames between inventory and OSS systems.</li>
+        <li>Wrote runbooks, troubleshooting flowcharts, escalation criteria and RMA checklists: wrong escalations 10% → 0%, ticket handling time −40%.</li>
+        <li>Bridged Japanese and Indian stakeholders (reports, meetings, interpreting). Trained 4 new hires; OJT trainer after 5 months, team lead within a year.</li>
+      </ul>
+      <div class="stack">L2 switches · Baseband units · TeraTerm · Salesforce · OSS · Team of 8</div>
+    </div>
+
+    <div class="item">
+      <h3>In-house IT Support</h3>
+      <div class="meta">Ochiairo Co., Ltd. (hotel) · Apr 2021 – Jun 2022</div>
+      <ul>
+        <li>Sole IT staff: front-desk PCs, printers, IP phones, room and inventory management software.</li>
+        <li>Automated routine work with VBA (about 4 h → 15 min).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <table>
+      <tr><td><b>Network</b></td><td>Cisco NCS 540 (IOS XR), L2 switches / routers, VLAN, static routing, PTP, SNMP, Syslog, TWAMP; OSPF / BGP at CCNA lab level</td></tr>
+      <tr><td><b>Security</b></td><td>IPsec VPN, ZeroTier, firewalls (edge router, firewalld), Wazuh SIEM, HTTPS, risk-matrix based hardening; studying Microsoft Defender, Zscaler, Purview, Qualys</td></tr>
+      <tr><td><b>Servers / OS</b></td><td>Rocky Linux (DHCP, TFTP, HTTPS, PXE), load balancing and redundancy, Windows</td></tr>
+      <tr><td><b>Automation</b></td><td>Python, web apps, TeraTerm macros, UiPath, Power Automate, VBA</td></tr>
+      <tr><td><b>Management</b></td><td>Team leadership (8–11), SLA incident response, change management, runbooks, vendor coordination, PMP / Scrum</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <table>
+      <tr><td>Project Management Professional (PMP)</td><td>2026</td></tr>
+      <tr><td>Professional Scrum Master II (PSM II)</td><td>2026</td></tr>
+      <tr><td>Lean Six Sigma Yellow Belt</td><td>2026</td></tr>
+      <tr><td>Microsoft Certified: AI Transformation Leader / AI Business Professional</td><td>2026</td></tr>
+      <tr><td>LinuC Level 3 – 304 Virtualization &amp; High Availability</td><td>2026</td></tr>
+      <tr><td>Google IT Automation with Python Professional Certificate</td><td>2024</td></tr>
+      <tr><td>Microsoft Certified: Azure Fundamentals</td><td>2024</td></tr>
+      <tr><td>Fundamental Information Technology Engineer (FE, IPA Japan)</td><td>2023</td></tr>
+      <tr><td>Information Security Management (SG, IPA Japan)</td><td>2023</td></tr>
+      <tr><td>Cisco CCNA</td><td>2022</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <table>
+      <tr><td><b>Japanese</b></td><td>JLPT N1 (2019), BJT Business Japanese J1 (2026)</td></tr>
+      <tr><td><b>English</b></td><td>Duolingo CEFR C1 (2026), TOEIC L&amp;R 905 (2019)</td></tr>
+      <tr><td><b>Vietnamese</b></td><td>Native</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <h3>B.A. Business Information Management</h3>
+      <div class="meta">Niigata University of Management, Japan · 2018 – 2021 (transfer)</div>
+    </div>
+    <div class="item">
+      <h3>Japanese Studies (transferred out)</h3>
+      <div class="meta">University of Social Sciences and Humanities, Ho Chi Minh City · 2015 – 2017</div>
+    </div>
+  </section>
+
+  <footer>Last updated: December 2026</footer>
+</main>
+</body>
+</html>

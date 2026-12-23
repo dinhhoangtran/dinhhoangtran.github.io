@@ -29,7 +29,8 @@
   .highlights span { font-size:.85rem; color:var(--muted); }
   table { width:100%; border-collapse:collapse; font-size:.93rem; }
   td { padding:5px 8px 5px 0; vertical-align:top; border-bottom:1px solid var(--card); }
-  td:last-child { white-space:nowrap; color:var(--muted); text-align:right; }
+  td:last-child { color:var(--muted); }
+  .dates td:last-child { white-space:nowrap; text-align:right; }
   footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
   @media print { body { font-size:11.5px; } main { padding:0; } .links a { color:inherit; } h2 { margin-top:22px; } .item { break-inside:avoid; } }
 </style>
@@ -59,8 +60,21 @@
     <h2>Experience</h2>
 
     <div class="item">
+      <h3>IT Security Support Engineer</h3>
+      <div class="meta">IT services company of a U.S. insurance group, Tokyo · Feb 2027 – present</div>
+      <ul>
+        <li>Operate and support endpoint security tools on servers and PCs (Microsoft Defender).</li>
+        <li>Support data loss prevention (Zscaler) and vulnerability management (Qualys).</li>
+        <li>Administer internet access, email security and data protection policies.</li>
+        <li>Maintain SaaS systems and security tools, and support Windows/Linux servers.</li>
+        <li>Coordinate in English with engineers at the U.S. headquarters, and with internal teams on security compliance.</li>
+      </ul>
+      <div class="stack">Microsoft Defender · Zscaler · Qualys · Windows · Linux</div>
+    </div>
+
+    <div class="item">
       <h3>IT Infrastructure Engineer · Team Lead</h3>
-      <div class="meta">HJC Co., Ltd. (on-site at a network equipment vendor) · Jan 2025 – present</div>
+      <div class="meta">HJC Co., Ltd. (on-site at a network equipment vendor) · Jan 2025 – Jan 2027</div>
       <p>Design, build and operation of a verification lab for Open RAN equipment of a major Japanese mobile carrier: firmware upgrades, hardware diagnostics and RMA.</p>
       <ul>
         <li>Designed the lab network on 3 Cisco NCS 540 (IOS XR) routers: 3 VLANs separating host and BMC segments, static routing, rack and cabling layout for up to 70 devices tested in parallel.</li>
@@ -116,7 +130,7 @@
     <h2>Skills</h2>
     <table>
       <tr><td><b>Network</b></td><td>Cisco NCS 540 (IOS XR), L2 switches / routers, VLAN, static routing, PTP, SNMP, Syslog, TWAMP; OSPF / BGP at CCNA lab level</td></tr>
-      <tr><td><b>Security</b></td><td>IPsec VPN, ZeroTier, firewalls (edge router, firewalld), Wazuh SIEM, HTTPS, risk-matrix based hardening; studying Microsoft Defender, Zscaler, Purview, Qualys</td></tr>
+      <tr><td><b>Security</b></td><td>IPsec VPN, ZeroTier, firewalls (edge router, firewalld), Wazuh SIEM, HTTPS, risk-matrix based hardening, Microsoft Defender, Zscaler, Qualys; studying Microsoft Purview</td></tr>
       <tr><td><b>Servers / OS</b></td><td>Rocky Linux (DHCP, TFTP, HTTPS, PXE), load balancing and redundancy, Windows</td></tr>
       <tr><td><b>Automation</b></td><td>Python, web apps, TeraTerm macros, UiPath, Power Automate, VBA</td></tr>
       <tr><td><b>Management</b></td><td>Team leadership (8–11), SLA incident response, change management, runbooks, vendor coordination, PMP / Scrum</td></tr>
@@ -125,7 +139,7 @@
 
   <section>
     <h2>Certifications</h2>
-    <table>
+    <table class="dates">
       <tr><td>Project Management Professional (PMP)</td><td>2026</td></tr>
       <tr><td>Professional Scrum Master II (PSM II)</td><td>2026</td></tr>
       <tr><td>Lean Six Sigma Yellow Belt</td><td>2026</td></tr>
@@ -160,7 +174,7 @@
     </div>
   </section>
 
-  <footer>Last updated: December 2026</footer>
+  <footer>Last updated: February 2027</footer>
 </main>
 </body>
 </html>
